@@ -1,0 +1,57 @@
+# =========================
+# Node dependencies
+# =========================
+node_modules/
+npm-debug.log*
+
+# =========================
+# Build outputs
+# =========================
+dist/
+build/
+
+# =========================
+# Environment vars
+# =========================
+.env
+.env.local
+.env.development
+.env.production
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+debug.log
+error.log
+
+# =========================
+# Temporary files
+# =========================
+.DS_Store
+Thumbs.db
+*.tmp
+
+# =========================
+# Vite / React development
+# =========================
+frontend/.vite/
+frontend/.eslintcache
+
+# =========================
+# NestJS build & cache
+# =========================
+backend/.nestjs/
+backend/.cache/
+
+# =========================
+# SQLite Database (opcional)
+# Si NO quieres subir la base de datos real
+# =========================
+backend/employees.db
+
+# =========================
+# Coverage
+# =========================
+coverage/
